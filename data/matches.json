@@ -1,0 +1,53 @@
+{
+  "matches": {
+    "1": {
+      "id": 1,
+      "team_role_id": 1395074358371946517,
+      "team_name": "iii",
+      "match_time": "2025-07-29T15:27:00+00:00",
+      "description": "TND VS IDT",
+      "image_url": "https://cdn.discordapp.com/ephemeral-attachments/1399752806247956510/1399774876562358393/tnd.webp?ex=688a3971&is=6888e7f1&hm=51b09a28a679ca3901cbf2e125f093de1b5b63adc1a60fd8cb72eb59c5ca37e6&",
+      "created_by": 1215053388404756580,
+      "created_at": "2025-07-29T15:25:37.891921+00:00",
+      "status": "ended",
+      "reminders_sent": {
+        "10_minutes": false,
+        "3_minutes": false
+      },
+      "ended_at": "2025-08-05T10:02:14.910718+00:00"
+    },
+    "2": {
+      "id": 2,
+      "team_role_id": 1395074358371946517,
+      "team_name": "iii",
+      "match_time": "2025-07-29T15:43:00+00:00",
+      "description": "TND vs AS",
+      "image_url": "https://cdn.discordapp.com/ephemeral-attachments/1399752806247956510/1399776111423918090/tnd.webp?ex=688a3a97&is=6888e917&hm=f673b8ba7581b4bb15eccf911fede861a5d2b3ba74e164443b089b1c5e76c9e9&",
+      "created_by": 1215053388404756580,
+      "created_at": "2025-07-29T15:30:32.194127+00:00",
+      "status": "ended",
+      "reminders_sent": {
+        "10_minutes": true,
+        "3_minutes": false
+      },
+      "ended_at": "2025-08-05T10:02:19.460480+00:00"
+    },
+    "3": {
+      "id": 3,
+      "team_role_id": 1395074358371946517,
+      "team_name": "iii",
+      "match_time": "2025-08-05T10:06:00+00:00",
+      "description": "match",
+      "image_url": null,
+      "created_by": 1215053388404756580,
+      "created_at": "2025-08-05T10:01:11.068554+00:00",
+      "status": "ended",
+      "reminders_sent": {
+        "10_minutes": true,
+        "3_minutes": false
+      },
+      "ended_at": "2025-08-05T10:01:58.626177+00:00"
+    }
+  },
+  "next_id": 4
+}
